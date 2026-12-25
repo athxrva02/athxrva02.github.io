@@ -11,16 +11,9 @@
 <style>
 :root{color-scheme:dark;--bg:#0c1330;--ink:#e9edfb;--soft:#c6d0f2;--line:#2b376b;--blue:#9db6ff;--field:#172f86;--wash:#141e49;--hot:#ff6a13;--hottext:#ff9a5c}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:68px}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 max(5vw,16px,(100vw - 1180px)/2);min-height:54px;background:rgba(12,19,48,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(157,182,255,.18)}
-.topbar .brand{font:400 18px/1 "Young Serif",Georgia,serif;color:#fff;text-decoration:none;white-space:nowrap;flex-shrink:0}
-.topbar .brand:hover{color:var(--blue)}
-.navlinks{display:flex;align-items:center;gap:18px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;-webkit-overflow-scrolling:touch}
-.navlinks::-webkit-scrollbar{display:none}
-.navlinks a,.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-.navlinks a{color:#e9edfb;text-decoration:none;font-size:15px}
-.navlinks a:hover{color:#fff;text-decoration:underline}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .band{padding:clamp(36px,6vw,76px) max(5vw,16px,(100vw - 1180px)/2)}
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
 h1{font-size:clamp(36px,5.4vw,52px)}h2{font-size:clamp(30px,4vw,40px);margin-bottom:28px}h3{font-size:24px}
@@ -85,7 +78,6 @@ ul{margin:0;padding-left:1.1em;max-width:68ch}li{margin-bottom:9px}li::marker{co
 .mail{font:400 clamp(24px,4.6vw,44px)/1.2 "Young Serif",Georgia,serif;display:inline-block;overflow-wrap:anywhere}
 .contact-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 22px}
 footer .mailrow{margin:0 0 18px}
-@media(max-width:560px){.topbar{gap:12px}.topbar .brand{font-size:15px}.navlinks{gap:14px}.navlinks a{font-size:14px}}
 @media(min-width:660px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.proj{grid-template-columns:132px minmax(0,1fr)}.skills div{grid-template-columns:140px minmax(0,1fr)}}
 @media(min-width:900px){.hero{gap:64px}.job{grid-template-columns:270px minmax(0,1fr)}}
 .wall .low{display:none}
@@ -107,11 +99,6 @@ footer .mailrow{margin:0 0 18px}
 <g id="d-nodes" stroke="#1d3fa6" stroke-width="2.6"><path d="M28 34H60L92 34M28 34L60 74L92 34M60 34V74" fill="none"/><circle cx="28" cy="34" r="10" fill="#c3d3f5"/><circle cx="60" cy="34" r="10" fill="#6f90de"/><circle cx="92" cy="34" r="10" fill="#c3d3f5"/><path d="M60 58L65 69L77 70L68 78L71 90L60 84L49 90L52 78L43 70L55 69Z" fill="#c3d3f5"/></g>
 <g id="d-image" stroke="#1d3fa6" stroke-width="2.6" stroke-linejoin="round"><rect x="26" y="26" width="68" height="58" fill="#c3d3f5"/><path d="M26 74L46 52L60 66L72 56L94 76V84H26Z" fill="#6f90de"/><circle cx="46" cy="40" r="6" fill="#fff"/><path d="M70 26H94V50H82V38H70Z" fill="#1d3fa6"/></g>
 </defs></svg>
-
-<nav class="topbar" aria-label="Sections">
-<a class="brand" href="#top">Atharva Dagaonkar</a>
-<div class="navlinks"><a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#awards">Awards</a><a href="#contact">Contact</a></div>
-</nav>
 
 <header class="band field" id="top">
 <div class="hero">
