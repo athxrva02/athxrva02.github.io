@@ -27,6 +27,12 @@ nav a{text-decoration:none}nav a:hover{text-decoration:underline}
 .hero h1{margin-bottom:18px}
 .lead{font-size:19px;line-height:1.45}
 .links{display:flex;flex-wrap:wrap;gap:0 20px}
+.mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px}
+.mailrow a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.copy{font:600 14px/1 Figtree,system-ui,sans-serif;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:9px 14px;cursor:pointer;min-height:38px;transition:background .15s,border-color .15s}
+.copy:hover{background:rgba(255,255,255,.22);border-color:#fff}
+.copy:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.copy[data-done]{background:var(--hot);border-color:var(--hot);color:#fff}
 .wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:#0f2468;padding:4px;width:100%;max-width:580px;justify-self:center}
 .tile{aspect-ratio:1;background:#fbfcff;position:relative;display:block;overflow:hidden}
 .tile svg{display:block;width:100%;height:100%}
@@ -51,7 +57,8 @@ ul{margin:0;padding-left:1.1em;max-width:68ch}li{margin-bottom:9px}li::marker{co
 .skills{margin:0}.skills div{display:grid;gap:2px 28px;padding:12px 0;border-top:1px solid var(--line)}
 .skills dt{font-weight:700;color:var(--blue)}.skills dd{margin:0}
 .sub{margin:48px 0 20px}
-.mail{font:400 clamp(24px,4.6vw,44px)/1.2 "Young Serif",Georgia,serif;display:inline-block;margin-bottom:18px;overflow-wrap:anywhere}
+.mail{font:400 clamp(24px,4.6vw,44px)/1.2 "Young Serif",Georgia,serif;display:inline-block;overflow-wrap:anywhere}
+footer .mailrow{margin:0 0 18px}
 @media(min-width:660px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.proj{grid-template-columns:132px minmax(0,1fr)}.skills div{grid-template-columns:140px minmax(0,1fr)}}
 @media(min-width:900px){.hero{gap:64px}.job{grid-template-columns:270px minmax(0,1fr)}}
 .wall .low{display:none}
@@ -83,6 +90,7 @@ ul{margin:0;padding-left:1.1em;max-width:68ch}li{margin-bottom:9px}li::marker{co
 <p class="lead">Software engineer working on distributed systems and applied AI. MSc Computer Science student at TU Delft and Research Intern at ING in Amsterdam.</p>
 <p>At ING I research the move from agile to agentic software engineering. Before that I worked on large-scale agentic migrations at Google in Munich and multi-agent systems at Rabobank, and led a full-stack team at ARRISE.</p>
 <div class="links"><a href="https://github.com/athxrva02">GitHub</a><a href="https://www.linkedin.com/in/atharva-dagaonkar">LinkedIn</a><a href="https://scholar.google.com/citations?hl=en&amp;user=dHQlZFgAAAAJ">Scholar</a><a href="https://drive.google.com/file/d/1wrWekyG910taE2ozjqwWYiodHIBFZTAK/view?usp=sharing">Resume (PDF)</a></div>
+<div class="mailrow"><a href="mailto:adagaonkar@tudelft.nl">adagaonkar@tudelft.nl</a><button type="button" class="copy" data-copy="adagaonkar@tudelft.nl" aria-label="Copy email address">Copy</button></div>
 </div>
 <div class="wall" id="wall"></div>
 </div>
@@ -92,14 +100,14 @@ ul{margin:0;padding-left:1.1em;max-width:68ch}li{margin-bottom:9px}li::marker{co
 <h2>Education</h2>
 <div class="grid">
 <div id="tudelft"><h3>Delft University of Technology</h3><p class="meta">MSc Computer Science, 2025 – 2027</p><p>Software engineering, machine learning and distributed systems. GPA 8.5/10.</p></div>
-<div id="vit"><h3>Vellore Institute of Technology</h3><p class="meta">B.Tech Computer Science and Engineering, 2020 – 2024</p><p>CGPA 8.73/10.</p></div>
+<div id="vit"><h3>Vellore Institute of Technology</h3><p class="meta">B.Tech Computer Science and Engineering, 2020 – 2024</p><p>Calculus, Statistics, Operating Systems, Databases. CGPA 8.73/10.</p></div>
 </div>
 </section>
 
 <section class="band wash" id="experience">
 <h2>Experience</h2>
 <article class="job" id="ing"><div><h3>ING</h3><p class="meta">Research Intern<br>October 2026 – May 2027<br>Amsterdam, Netherlands</p></div>
-<ul><li>Researching ING’s transformation from agile to agentic software engineering.</li><li>Building developer platforms that improve productivity, and exploring how agentic tools can shape the next era of software engineering at the bank.</li></ul></article>
+<ul><li>Researching the transforming team sizes and structures in the agentic era.</li><li>Aiding the development of developer platforms that improve productivity, and exploring how agentic tools can shape the next era of software engineering at the bank.</li></ul></article>
 <article class="job" id="google"><div><h3>Google</h3><p class="meta">Software Engineering Intern<br>July 2026 – October 2026<br>Munich, Germany<br>Google Core, Agentic Security and Migrations</p></div>
 <div><dl class="nums"><div><dt>legacy C++ libraries migrated to memory-safe Rust alternatives</dt><dd>20+</dd></div><div><dt>improvement in subsequent migration success rate</dt><dd>25%</dd></div></dl>
 <ul><li>Built the LLM-assisted C++ dependency migration platform behind those moves, in Java and Python.</li><li>Designed and implemented observability and automated feedback loops, using telemetry from Google’s internal infrastructure to evaluate migration outcomes.</li><li>Developed an Angular dashboard to monitor migration outcomes, with reusable components and test-driven development.</li></ul></div></article>
@@ -147,7 +155,7 @@ ul{margin:0;padding-left:1.1em;max-width:68ch}li{margin-bottom:9px}li::marker{co
 
 <footer class="band field" id="contact">
 <h2>Get in touch</h2>
-<a class="mail" href="mailto:adagaonkar@tudelft.nl">adagaonkar@tudelft.nl</a>
+<div class="mailrow"><a class="mail" href="mailto:adagaonkar@tudelft.nl">adagaonkar@tudelft.nl</a><button type="button" class="copy" data-copy="adagaonkar@tudelft.nl" aria-label="Copy email address">Copy</button></div>
 <p>Delft, Netherlands</p>
 <div class="links"><a href="https://athxrva02.github.io/">Website</a><a href="https://github.com/athxrva02">GitHub</a><a href="https://www.linkedin.com/in/atharva-dagaonkar">LinkedIn</a></div>
 </footer>
@@ -156,7 +164,7 @@ ul{margin:0;padding-left:1.1em;max-width:68ch}li{margin-bottom:9px}li::marker{co
 {
 const $=i=>document.getElementById(i);
 const pic=d=>`<svg viewBox="0 0 120 120" aria-hidden="true"><use href="#corners"/><use class="low" href="#low"/><use class="art" href="#d-${d}"/></svg>`;
-const tiles=[['loop','ing','Agentic engineering'],['crab','google','Agentic migrations'],['mill','tudelft','MSc CS at TU Delft'],['ring','dynamo','Distributed systems'],0,['bug','triage','Automated debugging'],['visor','visionos','Spatial computing'],['mic','prep','AI coaching'],['leaf','greenfield','Developer tools']];
+const tiles=[['loop','ing','Agentic engineering'],['crab','google','Agentic migrations'],['mill','tudelft','MSc CS at TU Delft'],['ring','dynamo','Distributed systems'],0,['bug','triage','Automated debugging'],['visor','visionos','Spatial computing'],['mic','prep','Speech AI'],['leaf','greenfield','Developer tools']];
 $('wall').innerHTML=tiles.map(t=>t?`<a class="tile" href="#${t[1]}">${pic(t[0])}<span>${t[2]}</span></a>`:'<div class="tile"><img src="atharva.jpeg" width="400" height="400" alt="Portrait of Atharva Dagaonkar"></div>').join('');
 
 const gh='https://github.com/', me=gh+'athxrva02/';
@@ -169,6 +177,17 @@ const projects=[
 ['nodes','marl','MARL framework for sequential decision making','Multi-agent reinforcement learning',['A framework for sequential decision making in a multi-agent setting.'],[['Source code',me+'MARL']]],
 ['image','jpeg','JPEG re-encoding confound control dataset','Deep learning research',['A controlled-experiment dataset that isolates one acknowledged but unmeasured confound in ImageNet-C.'],[['Source code',me+'FRMDL-Control-Dataset']]]];
 $('plist').innerHTML=projects.map(([p,id,t,s,b,l])=>`<article class="proj" id="${id}"><div class="tile">${pic(p)}</div><div><h3>${t}</h3><p class="meta">${s}</p>${b.length>1?`<ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${b[0]}</p>`}${l.map(([n,u])=>`<a class="go" href="${u}">${n}</a>`).join('')}</div></article>`).join('');
+
+document.querySelectorAll('.copy').forEach(btn=>{
+btn.addEventListener('click',async()=>{
+const text=btn.dataset.copy;
+try{await navigator.clipboard.writeText(text);}catch{const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();}
+clearTimeout(btn._t);
+btn.textContent='Copied';
+btn.setAttribute('data-done','');
+btn._t=setTimeout(()=>{btn.textContent='Copy';btn.removeAttribute('data-done');},1800);
+});
+});
 }
 </script>
 </body>
